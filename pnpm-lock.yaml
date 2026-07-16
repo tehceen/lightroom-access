@@ -40,8 +40,8 @@ importers:
         specifier: ^2.14.501
         version: 2.14.501(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)(webpack@5.108.4)
       '@salla.sa/twilight-components':
-        specifier: ^2.14.501
-        version: 2.14.501(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)(lit@3.3.3)(webpack@5.108.4)
+        specifier: ^2.14.504
+        version: 2.14.504(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)(lit@3.3.3)(webpack@5.108.4)
       '@salla.sa/twilight-tailwind-theme':
         specifier: ^2.14.501
         version: 2.14.501
@@ -1096,20 +1096,31 @@ packages:
     resolution: {integrity: sha512-tmmZ3lQxAe/k/+rNnXQRawJ4NjxO2hqiOLTHvWchtGZULp4RyFeh6aU4XdOYBFe2KE1oShQTv4AblOs2iOrNnQ==}
     engines: {node: '>= 10.0.0'}
 
-  '@salla.sa/applepay@2.14.501':
-    resolution: {integrity: sha512-XxCt21sBSKhmhwl/4Yb5X2hZw0X164yuLuwHlSNywJNJv6rG+qWsUH+WDVIKrvR9CC9jg4hZNTDuA06TDu1tSg==}
+  '@salla.sa/applepay@2.14.504':
+    resolution: {integrity: sha512-ZQ6OU3ibtrm7QmDyKO+ZOzq7ugtkRlhqen1BmW4Ymuuqna4vZtF5ErX5KmR1Pu+m2zqFC18EjTbZQd/8ajRnNA==}
 
   '@salla.sa/base@2.14.501':
     resolution: {integrity: sha512-Rur1U7/Ku5Vg0+5cRwGhpSRlec/MZ7cfK0gIEPe3kbZe3Ar2nZzGHClE0S+bL42J6my9jaNF6+c0ptBVoppPEw==}
 
-  '@salla.sa/twilight-components@2.14.501':
-    resolution: {integrity: sha512-I0ITP3fjZ48/blT7GIg8tojR0r+UbZGw4suEE7Y/01yZNB6ZYu6YNTEKUzm44/XgVPY8IVwePPKTXb4vaeUeig==}
+  '@salla.sa/base@2.14.504':
+    resolution: {integrity: sha512-GJb+mRW6KQNmMNix0eniH5BpNG5RF84FTOw1i9msvKXM7szdAzDYsWY3nBzAA9YMi+lDoDTVmynbAXO9aO/0BA==}
+
+  '@salla.sa/twilight-components@2.14.504':
+    resolution: {integrity: sha512-EU8Wq6PHzf40O56AbrEdPzLXc6E78VTxkOtUwXwCirnrDMeQguVG+0spSoHc4ijylRRTVYPffYbC9Px2493vAA==}
 
   '@salla.sa/twilight-tailwind-theme@2.14.501':
     resolution: {integrity: sha512-K/8HGUqBJF0jlebVVUXiS4hTs7gkZRI3+U6qZDjzADiCelxXHF9736Uv8XVUYfJIW/3krtEyElnL5byjc4mcpw==}
 
+  '@salla.sa/twilight-tailwind-theme@2.14.504':
+    resolution: {integrity: sha512-2Luz/tjdLDei5Zk7K4yD6pnfKu4/ccBb3aQKxrMVkUCr+r758Pimh9Rx3sC7Cb0d3TCg/y8sSy0pr4d3H1vuIA==}
+
   '@salla.sa/twilight@2.14.501':
     resolution: {integrity: sha512-47k26zQUbJY7ONSmIarnZZlMytznkWjuP20vT7N4pNgkRbMk76Z+MzLL/YA2cjG24wR7Gd9u1b+P85pI51cu3Q==}
+    peerDependencies:
+      webpack: ^4 || ^5
+
+  '@salla.sa/twilight@2.14.504':
+    resolution: {integrity: sha512-1cL2akjzwffywYXDLLd9r/NZ8oi8TrHTqjxXYg6DTLnkEOHd44OR/7+erf4hbgBEu5PggT+HJ0YsOEQcD0w2xQ==}
     peerDependencies:
       webpack: ^4 || ^5
 
@@ -1747,8 +1758,8 @@ packages:
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
 
-  fast-equals@5.4.0:
-    resolution: {integrity: sha512-jt2DW/aNFNwke7AUd+Z+e6pz39KO5rzdbbFCg2sGafS4mk13MI7Z8O5z9cADNn5lhGODIgLwug6TZO2ctf7kcw==}
+  fast-equals@5.4.1:
+    resolution: {integrity: sha512-DjlFSM5Pk9cGcL0q5QXl66eGzx0N6szNgaswwc5ZphlBohjTVJSnGgI+rJVOgOi65qUoQnDZN4nDqi33udtydQ==}
     engines: {node: '>=6.0.0'}
 
   fast-glob@3.3.3:
@@ -3989,7 +4000,7 @@ snapshots:
   '@googlemaps/markerclusterer@2.6.2':
     dependencies:
       '@types/supercluster': 7.1.3
-      fast-equals: 5.4.0
+      fast-equals: 5.4.1
       supercluster: 8.0.1
 
   '@jest/pattern@30.4.0':
@@ -4118,7 +4129,7 @@ snapshots:
       '@parcel/watcher-win32-x64': 2.5.6
     optional: true
 
-  '@salla.sa/applepay@2.14.501':
+  '@salla.sa/applepay@2.14.504':
     dependencies:
       axios: 1.18.1
     transitivePeerDependencies:
@@ -4132,12 +4143,19 @@ snapshots:
       lodash: 4.18.1
       store: 2.0.12
 
-  '@salla.sa/twilight-components@2.14.501(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)(lit@3.3.3)(webpack@5.108.4)':
+  '@salla.sa/base@2.14.504':
+    dependencies:
+      '@types/applepayjs': 14.0.9
+      eventemitter2: 6.4.9
+      lodash: 4.18.1
+      store: 2.0.12
+
+  '@salla.sa/twilight-components@2.14.504(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)(lit@3.3.3)(webpack@5.108.4)':
     dependencies:
       '@googlemaps/markerclusterer': 2.6.2
-      '@salla.sa/applepay': 2.14.501
-      '@salla.sa/twilight': 2.14.501(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)(webpack@5.108.4)
-      '@salla.sa/twilight-tailwind-theme': 2.14.501
+      '@salla.sa/applepay': 2.14.504
+      '@salla.sa/twilight': 2.14.504(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)(webpack@5.108.4)
+      '@salla.sa/twilight-tailwind-theme': 2.14.504
       '@salla.sa/ui-address-autocomplete-widget': 1.2.1
       '@salla.sa/ui-google-map-render': 1.2.1(@googlemaps/markerclusterer@2.6.2)(@salla.sa/ui-address-autocomplete-widget@1.2.1)(lit@3.3.3)
       '@types/node': 20.19.43
@@ -4167,10 +4185,28 @@ snapshots:
 
   '@salla.sa/twilight-tailwind-theme@2.14.501': {}
 
+  '@salla.sa/twilight-tailwind-theme@2.14.504': {}
+
   '@salla.sa/twilight@2.14.501(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)(webpack@5.108.4)':
     dependencies:
       '@jitsu/js': 1.11.0(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)
       '@salla.sa/base': 2.14.501
+      axios: 1.18.1
+      infinite-scroll: 4.0.1
+      jwt-decode: 4.0.0
+      lang.js: 1.1.14
+      webpack: 5.108.4(postcss@8.5.16)(webpack-cli@7.2.1)
+      websocket: 1.0.35
+    transitivePeerDependencies:
+      - '@jitsu/protocols'
+      - '@types/dlv'
+      - debug
+      - supports-color
+
+  '@salla.sa/twilight@2.14.504(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)(webpack@5.108.4)':
+    dependencies:
+      '@jitsu/js': 1.11.0(@jitsu/protocols@1.11.0)(@types/dlv@1.1.5)
+      '@salla.sa/base': 2.14.504
       axios: 1.18.1
       infinite-scroll: 4.0.1
       jwt-decode: 4.0.0
@@ -4821,7 +4857,7 @@ snapshots:
 
   fast-deep-equal@3.1.3: {}
 
-  fast-equals@5.4.0: {}
+  fast-equals@5.4.1: {}
 
   fast-glob@3.3.3:
     dependencies:
